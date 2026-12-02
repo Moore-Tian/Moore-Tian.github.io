@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muzhao Tian (田沐钊) | Homepage</title>
+  <meta name="description" content="Muzhao Tian (田沐钊), M.S. student at Fudan NLP Group and research intern at Microsoft Research Asia. Research on LLM agents, agentic model training, evaluation, and reinforcement learning." />
+  <meta name="theme-color" content="#fffdfd" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preload" as="image" href="assets/img/avatar-cartoon.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400..700&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Space+Mono:wght@400;700&family=Noto+Serif+SC:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <div class="bg-blob bg-blob--1" aria-hidden="true"></div>
+  <div class="bg-blob bg-blob--2" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="wrap">
+      <a class="nav__brand" href="#top"><img src="assets/img/avatar-cartoon.webp" alt="" />Muzhao Tian</a>
+      <a class="nav__link" href="#experience">Experience</a>
+      <a class="nav__link nav__link--hide" href="#education">Education</a>
+      <a class="nav__link nav__link--hide" href="#news">News</a>
+      <a class="nav__link" href="#publications">Publications</a>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <section class="hero">
+      <div>
+        <h1>Muzhao Tian</h1>
+        <p>
+          Hi there <span class="wave">👋</span> I'm <strong>Muzhao Tian</strong> (<span lang="zh">田沐钊</span>), a second-year M.S. student in Computer Science at
+          <a href="https://www.fudan.edu.cn/" target="_blank" rel="noopener"><span class="logo-word"><img class="inline-logo" src="assets/img/logos/fudan-seal.webp" alt="" />Fudan University</span></a>
+          and a member of the
+          <a href="https://nlp.fudan.edu.cn/" target="_blank" rel="noopener"><span class="logo-word"><img class="inline-logo" src="assets/img/logos/fudannlp_badge.png" alt="" />Fudan NLP Group</span></a>,
+          advised by Assoc. Prof. <a href="https://faculty.fudan.edu.cn/zhengxq/zh_CN/" target="_blank" rel="noopener">Xiaoqing Zheng</a>.
+          I received my B.S. in Artificial Intelligence from the School of Data Science, Fudan University in 2025.
+        </p>
+        <p>
+          I am currently a research intern at the Visual Computing Group,
+          <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/" target="_blank" rel="noopener"><span class="logo-word"><img class="inline-logo" src="assets/img/logos/microsoft.svg" alt="" />Microsoft</span> Research Asia</a>,
+          mentored by <a href="https://www.microsoft.com/en-us/research/people/yifanyang/" target="_blank" rel="noopener">Yifan Yang</a>.
+        </p>
+        <p>
+          My research centers on <strong>LLM agents</strong> and <strong>agentic model training</strong> &mdash; building the
+          <a href="#p-evalopt">evaluators</a>, <a href="#p-envopt">environments</a>, and <a href="#p-freehand">harnesses</a>
+          that train and measure agents, and turning them into rewards and data for RL post-training on long-horizon, open-ended tasks.
+        </p>
+        <p>I'm open to <strong>research collaborations</strong> and <strong>new opportunities</strong> &mdash; feel free to reach out!</p>
+        <div class="links">
+          <a class="links__mail" href="mailto:mztian25@m.fudan.edu.cn"><i class="fa-regular fa-envelope"></i>mztian25@m.fudan.edu.cn</a>
+          <div class="links__row">
+            <a href="https://scholar.google.com/citations?user=O7kZayAAAAAJ" target="_blank" rel="noopener"><i class="fa-brands fa-google-scholar"></i>Google Scholar</a>
+            <a href="https://github.com/Moore-Tian" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>GitHub</a>
+            <button type="button" popovertarget="wechat"><i class="fa-brands fa-weixin"></i>WeChat</button>
+            <a href="assets/cv.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i>CV (PDF)</a>
+          </div>
+        </div>
+      </div>
+      <div class="profile">
+        <button class="portrait" type="button" aria-pressed="false" aria-label="Show photo of Muzhao Tian">
+          <span class="portrait__flip">
+            <span class="portrait__face portrait__face--front" aria-hidden="false"><img src="assets/img/avatar-cartoon.webp" alt="Illustrated avatar of Muzhao Tian" fetchpriority="high" /></span>
+            <span class="portrait__face portrait__face--back" aria-hidden="true"><img src="assets/img/avatar-photo.webp" alt="Photo of Muzhao Tian" /></span>
+          </span>
+          <span class="portrait__preview" aria-hidden="true">
+            <img class="portrait__preview-cartoon" src="assets/img/avatar-cartoon.webp" alt="" />
+            <img class="portrait__preview-photo" src="assets/img/avatar-photo.webp" alt="" />
+          </span>
+        </button>
+        <span class="portrait__hint"><span>↻</span> click to flip</span>
+      </div>
+    </section>
+
+    <div class="venues reveal" aria-label="Publication venues">
+      <span class="venues__label">PUBLISHED AT</span>
+      <b>NeurIPS</b><b>ICML</b><b>ICLR</b><b>ACL</b><b>EMNLP</b>
+    </div>
+
+    <section class="block reveal" id="experience">
+      <h2>Experience<span class="dot">.</span></h2>
+      <ul class="exp">
+        <li>
+          <span class="exp__date">Mar 2026 — Now</span>
+          <img class="exp__logo" src="assets/img/logos/microsoft.svg" alt="" />
+          <div>
+            <h3>Microsoft Research Asia <span class="exp__unit">· Visual Computing Group</span></h3>
+            <p class="exp__role">Research Intern, with <a href="https://www.microsoft.com/en-us/research/people/yifanyang/" target="_blank" rel="noopener">Yifan Yang</a> and <a href="https://www.microsoft.com/en-us/research/people/cluo/" target="_blank" rel="noopener">Chong Luo</a></p>
+            <p class="exp__desc">Agentic training infrastructure &mdash; evaluators, environments, and harnesses for LLM agents; document-to-slide generation; post-training data for MAI models.</p>
+          </div>
+        </li>
+        <li>
+          <span class="exp__date">Oct 2025 — Jan 2026</span>
+          <img class="exp__logo" src="assets/img/logos/meituan.png" alt="" />
+          <div>
+            <h3>Meituan <span class="exp__unit">· LongCat Interaction Team</span></h3>
+            <p class="exp__role">Research Collaboration</p>
+            <p class="exp__desc">Evaluating and improving long-horizon interactive agents, leading to <a href="#p-trip">TRIP-Bench</a> (ICML 2026).</p>
+          </div>
+        </li>
+        <li>
+          <span class="exp__date">Apr 2025 — Aug 2025</span>
+          <img class="exp__logo exp__logo--tile" src="assets/img/logos/initiai.png" alt="" />
+          <div>
+            <h3>initi:AI</h3>
+            <p class="exp__role">Algorithm Intern</p>
+            <p class="exp__desc">Post-training for music generation, shipped in <strong>“Yinchao Music”</strong> with ByteDance; cross-pitch-robust voice conversion.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block reveal" id="education">
+      <h2>Education<span class="dot">.</span></h2>
+      <ul class="exp">
+        <li>
+          <span class="exp__date">Sep 2025 — Now</span>
+          <img class="exp__logo" src="assets/img/logos/fudannlp_badge.png" alt="" />
+          <div>
+            <h3>Fudan University <span class="exp__unit">· Fudan NLP Group</span></h3>
+            <p class="exp__role">M.S. in Computer Science, advised by Assoc. Prof. Xiaoqing Zheng</p>
+            <p class="exp__desc">LLM agents, reward modeling, agentic RL, and long-term memory.</p>
+          </div>
+        </li>
+        <li>
+          <span class="exp__date">Sep 2021 — Jun 2025</span>
+          <img class="exp__logo" src="assets/img/logos/fudan-seal.webp" alt="" />
+          <div>
+            <h3>Fudan University <span class="exp__unit">· School of Data Science</span></h3>
+            <p class="exp__role">B.S. in Artificial Intelligence</p>
+            <p class="exp__desc">Undergraduate Excellence Scholarship (2022, 2023, 2024) · Graduation Scholarship (2025)</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block reveal" id="news">
+      <h2>News<span class="dot">.</span></h2>
+      <ul class="news">
+        <li class="is-hot"><time>Dec 2026</time><p>Released three works on agent evaluators, harnesses, and environments &mdash; <a href="#p-evalopt"><strong>EvalOpt</strong></a>, <a href="#p-freehand"><strong>Freehand</strong></a>, and <a href="#p-envopt"><strong>EnvOpt</strong></a>.</p></li>
+        <li class="is-hot"><time>Sep 2026</time><p><strong>SkillLens</strong> accepted to <strong>NeurIPS 2026</strong>.</p></li>
+        <li><time>Sep 2026</time><p>Released <a href="#p-redeck"><strong>ReDeck</strong></a>, render-grounded refinement for document-to-slide generation.</p></li>
+        <li><time>Aug 2026</time><p><strong>DeepResearch rubrics</strong> paper accepted to <strong>EMNLP 2026</strong>.</p></li>
+        <li><time>May 2026</time><p><a href="#p-trip"><strong>TRIP-Bench</strong></a> accepted to <strong>ICML 2026</strong>.</p></li>
+        <li><time>Apr 2026</time><p><a href="#p-steem"><strong>SteeM</strong></a> accepted to <strong>ACL 2026</strong> (Main); survey <a href="#p-rh"><em>Reward Hacking in the Era of Large Models</em></a> released.</p></li>
+        <li><time>Mar 2026</time><p>Joined the Visual Computing Group at <strong>Microsoft Research Asia</strong> as a research intern.</p></li>
+        <li><time>Jan 2026</time><p><strong>RECAST</strong> accepted to <strong>ICLR 2026</strong>.</p></li>
+        <li><time>Sep 2025</time><p>Started my M.S. at <strong>Fudan NLP Group</strong>.</p></li>
+      </ul>
+    </section>
+
+    <section class="block reveal" id="publications">
+      <div class="section-head">
+        <h2>Publications<span class="dot">.</span></h2>
+        <p class="section-note"><sup>*</sup> equal contribution &nbsp;·&nbsp; <sup>&dagger;</sup> core contributor &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=O7kZayAAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a></p>
+      </div>
+      <h3 class="subhead">First / co-first author</h3>
+      <ul class="pubs">
+        <li class="pub" id="p-evalopt">
+          <a class="pub__thumb" href="https://arxiv.org/abs/2612.02431" target="_blank" rel="noopener"><span class="pub__badge">NEW</span><img src="assets/thumbs/evalopt.webp" alt="EvalOpt figure" loading="lazy" /></a>
+          <div>
+            <p class="pub__top"><span class="venue venue--plain">2026</span></p>
+            <h3 class="pub__name"><a href="https://arxiv.org/abs/2612.02431" target="_blank" rel="noopener">EvalOpt</a></h3>
+            <p class="pub__title">EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback</p>
+            <p class="pub__authors"><span class="me">Muzhao Tian</span>, Anzhe Cheng, Zezi Zeng, Yifan Yang, Yan Li, Xin Gao, Zisu Huang, Jingwen Xu, et al.</p>
+            <p class="pub__desc">Evolves evaluators from human preferences with frozen base models: <b>69.6%</b> held-out accuracy across <b>19 domains</b>, +5.5 pts over GEPA.</p>
+            <p class="pub__links"><a href="https://arxiv.org/abs/2612.02431" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a><a href="https://microsoft.github.io/EvalOpt/" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> Website</a><a href="https://huggingface.co/papers/2612.02431" target="_blank" rel="noopener"><img src="assets/img/logos/hugging-face.svg" alt="" /> HF Papers</a></p>
+          </div>
+        </li>
+        <li class="pub" id="p-freehand">
+          <a class="pub__thumb" href="https://arxiv.org/abs/2612.02442" target="_blank" rel="noopener"><span class="pub__badge">NEW</span><img src="assets/thumbs/freehand.webp" alt="Freehand figure" loading="lazy" /></a>
+          <div>
+            <p class="pub__top"><span class="venue venue--plain">2026</span></p>
+            <h3 class="pub__name"><a href="https://arxiv.org/abs/2612.02442" target="_blank" rel="noopener">Freehand</a></h3>
+            <p class="pub__title">Freehand: The Bitter Lesson Comes to Agent Harnesses</p>
+            <p class="pub__authors">Zezi Zeng, Yuke Zhao, <span class="me">Muzhao Tian</span>, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, et al.</p>
+            <p class="pub__desc">Give the model a shell, its own memory, and a meter: beats Codex, Claude Code, and Gemini CLI in <b>all 11 settings</b> at <b>49% lower cost</b>.</p>
+            <p class="pub__links"><a href="https://arxiv.org/abs/2612.02442" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a><a href="https://huggingface.co/papers/2612.02442" target="_blank" rel="noopener"><img src="assets/img/logos/hugging-face.svg" alt="" /> HF Papers</a></p>
+          </div>
+        </li>
+        <li class="pub" id="p-steem">
+          <a class="pub__thumb" href="https://aclanthology.org/2026.acl-long.670/" target="_blank" rel="noopener"><img src="assets/thumbs/steem.webp" alt="SteeM figure" loading="lazy" /></a>
+          <div>
+            <p class="pub__top"><span class="venue">ACL 2026 · Main</span></p>
+            <h3 class="pub__name"><a href="https://aclanthology.org/2026.acl-long.670/" target="_blank" rel="noopener">SteeM</a></h3>
+            <p class="pub__title">Controllable Memory Usage: Balancing Anchoring and Innovation in Long-Term Human&ndash;Agent Interaction</p>
+            <p class="pub__authors"><span class="me">Muzhao Tian</span><sup>*</sup>, Zisu Huang<sup>*</sup>, Xiaohua Wang, Jingwen Xu, Zhengkang Guo, et al.</p>
+            <p class="pub__desc">Makes reliance on interaction history <b>steerable</b> via a memory-dependence metric, preference-aligned SFT, and RL.</p>
+            <p class="pub__links"><a href="https://aclanthology.org/2026.acl-long.670/" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a><a href="https://github.com/Moore-Tian/SteeM-Memory-Control" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a></p>
+          </div>
+        </li>
+        <li class="pub" id="p-trip">
+          <a class="pub__thumb" href="https://arxiv.org/abs/2602.01675" target="_blank" rel="noopener"><img src="assets/thumbs/tripbench.webp" alt="TRIP-Bench figure" loading="lazy" /></a>
+          <div>
+            <p class="pub__top"><span class="venue">ICML 2026</span></p>
+            <h3 class="pub__name"><a href="https://arxiv.org/abs/2602.01675" target="_blank" rel="noopener">TRIP-Bench</a></h3>
+            <p class="pub__title">TRIP-Bench: A Benchmark for Long-Horizon Interactive Agents in Real-World Scenarios</p>
+            <p class="pub__authors">Yuanzhe Shen<sup>*</sup>, Zisu Huang<sup>*</sup>, Zhengyuan Wang<sup>*</sup>, <span class="me">Muzhao Tian</span><sup>*</sup>, et al.</p>
+            <p class="pub__desc">Travel-planning benchmark with 18 tools, 40+ requirements, and up to 15 user turns; <b>GTPO</b> improves long-horizon interaction via online multi-turn RL.</p>
+            <p class="pub__links"><a href="https://arxiv.org/abs/2602.01675" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></p>
+          </div>
+        </li>
+        <li class="pub" id="p-redeck">
+          <a class="pub__thumb" href="https://arxiv.org/abs/2609.00194" target="_blank" rel="noopener"><img src="assets/thumbs/redeck.webp" alt="ReDeck figure" loading="lazy" /></a>
+          <div>
+            <p class="pub__top"><span class="venue venue--plain">2026</span></p>
+            <h3 class="pub__name"><a href="https://arxiv.org/abs/2609.00194" target="_blank" rel="noopener">ReDeck</a></h3>
+            <p class="pub__title">ReDeck: Step-Level Render-Grounded Refinement for Document-to-Slide Generation</p>
+            <p class="pub__authors"><span class="me">Muzhao Tian</span><sup>*</sup>, Zezi Zeng<sup>*</sup>, Yifan Yang, Xin Gao, Yan Li, Zisu Huang, et al.</p>
+            <p class="pub__desc">Refines editable slides through atomic edits with immediate renderer feedback; <b>DeckQuiz</b> evaluates fidelity, layout, and design.</p>
+            <p class="pub__links"><a href="https://arxiv.org/abs/2609.00194" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a><a href="https://github.com/microsoft/ReDeck" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a></p>
+          </div>
+        </li>
+        <li class="pub" id="p-rh">
+          <a class="pub__thumb" href="https://arxiv.org/abs/2604.13602" target="_blank" rel="noopener"><img src="assets/thumbs/rewardhacking.webp" alt="Reward Hacking Survey figure" loading="lazy" /></a>
+          <div>
+            <p class="pub__top"><span class="venue venue--plain">Survey · 2026</span><span class="pub__cites"><i class="fa-solid fa-quote-right"></i> 55+ citations</span></p>
+            <h3 class="pub__name"><a href="https://arxiv.org/abs/2604.13602" target="_blank" rel="noopener">Reward Hacking Survey</a></h3>
+            <p class="pub__title">Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges</p>
+            <p class="pub__authors">Xiaohua Wang<sup>&dagger;</sup>, <span class="me">Muzhao Tian</span><sup>&dagger;</sup>, Yuqi Zeng<sup>&dagger;</sup>, Zisu Huang<sup>&dagger;</sup>, et al.</p>
+            <p class="pub__desc">Introduces the <b>Proxy Compression Hypothesis</b> and organizes detection and mitigation across language and multimodal alignment.</p>
+            <p class="pub__links"><a href="https://arxiv.org/abs/2604.13602" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Paper</a></p>
+          </div>
+        </li>
+      </ul>
+      <h3 class="subhead">Collaborations</h3>
+      <ul class="rows">
+        <li class="row" id="p-envopt"><span class="venue venue--plain">2026</span><div><a class="row__title" href="https://arxiv.org/abs/2611.41901" target="_blank" rel="noopener">EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training</a><span class="row__new">new</span> <a class="row__link" href="https://github.com/microsoft/EnvOpt" target="_blank" rel="noopener">Code</a><p class="pub__authors">Zisu Huang, Zicong Zhang, Jingwen Xu, Rui Wang, Yifan Yang, <span class="me">Muzhao Tian</span>, et al.</p></div></li>
+        <li class="row" id="p-skilllens"><span class="venue">NeurIPS 2026</span><div><a class="row__title" href="https://arxiv.org/abs/2605.23899" target="_blank" rel="noopener"><b>SkillLens</b>: From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills</a> <a class="row__link" href="https://github.com/microsoft/SkillLens" target="_blank" rel="noopener">Code</a><p class="pub__authors">Zisu Huang, Jingwen Xu, Yifan Yang, Ziyang Gong, Qihao Yang, <span class="me">Muzhao Tian</span>, et al.</p></div></li>
+        <li class="row" id="p-rubrics"><span class="venue">EMNLP 2026</span><div><a class="row__title" href="https://arxiv.org/abs/2602.03619" target="_blank" rel="noopener">Learning Query-Specific Rubrics from Human Preferences for DeepResearch Report Generation</a><p class="pub__authors">Changze Lv, Jie Zhou, Wentao Zhao, Jingwen Xu, Shihan Dou, Zisu Huang, <span class="me">Muzhao Tian</span>, et al.</p></div></li>
+        <li class="row" id="p-recast"><span class="venue">ICLR 2026</span><div><a class="row__title" href="https://arxiv.org/abs/2505.19030" target="_blank" rel="noopener">RECAST: Expanding the Boundaries of LLMs' Complex Instruction Following with Multi-Constraint Data</a><p class="pub__authors">Zhengkang Guo<sup>*</sup>, Wenhao Liu<sup>*</sup>, Mingchen Xie, Jingwen Xu, Zisu Huang, <span class="me">Muzhao Tian</span>, et al.</p></div></li>
+        <li class="row" id="p-aescode"><span class="venue venue--plain">2026</span><div><a class="row__title" href="https://arxiv.org/abs/2610.18860" target="_blank" rel="noopener">AesCode: Aesthetic Code Generation with Decoupled Cross-Modal Rewards</a> <a class="row__link" href="https://microsoft.github.io/AesCode/" target="_blank" rel="noopener">Website</a><p class="pub__authors">Xin Gao, Yifan Yang, Xin Li, Pan Wang, Yan Li, <span class="me">Muzhao Tian</span>, et al.</p></div></li>
+        <li class="row" id="p-bizgen"><span class="venue venue--plain">2026</span><div><a class="row__title" href="https://arxiv.org/abs/2603.25732" target="_blank" rel="noopener">BizGenEval: A Systematic Benchmark for Commercial Visual Content Generation</a><p class="pub__authors">Yan Li, Zezi Zeng, Ziwei Zhou, Xin Gao, <span class="me">Muzhao Tian</span>, et al.</p></div></li>
+        <li class="row" id="p-calibrated"><span class="venue venue--plain">2026</span><div><a class="row__title" href="https://arxiv.org/abs/2605.26403" target="_blank" rel="noopener">From Static Context to Calibrated Interactive RL: Mitigating Distribution Shift in Multi-turn Dialogue with Aligned Simulator</a><p class="pub__authors">Xiaohua Wang, Jiakang Yuan, Zisu Huang, <span class="me">Muzhao Tian</span>, et al.</p></div></li>
+        <li class="row" id="p-batcoder"><span class="venue venue--plain">2026</span><div><a class="row__title" href="https://arxiv.org/abs/2602.02554" target="_blank" rel="noopener">BatCoder: Self-Supervised Bidirectional Code-Documentation Learning via Back-Translation</a><p class="pub__authors">Jingwen Xu<sup>*</sup>, Yiyang Lu<sup>*</sup>, Zisu Huang, Changze Lv, Xiaohua Wang, &hellip;, <span class="me">Muzhao Tian</span>, et al.</p></div></li>
+        <li class="row" id="p-bench2"><span class="venue venue--plain">2026</span><div><a class="row__title" href="https://arxiv.org/abs/2601.03986" target="_blank" rel="noopener">Benchmark<sup>2</sup>: Systematic Evaluation of LLM Benchmarks</a><p class="pub__authors">Qi Qian, Chengsong Huang, Jingwen Xu, Changze Lv, Muling Wu, &hellip;, <span class="me">Muzhao Tian</span>, et al.</p></div></li>
+        <li class="row" id="p-cssg"><span class="venue venue--plain">2026</span><div><a class="row__title" href="https://arxiv.org/abs/2601.04085" target="_blank" rel="noopener">CSSG: Measuring Code Similarity with Semantic Graphs</a><p class="pub__authors">Yiyang Lu, Jingwen Xu, Changze Lv, Zisu Huang, Zhengkang Guo, Zhengyuan Wang, <span class="me">Muzhao Tian</span>, et al.</p></div></li>
+      </ul>
+    </section>
+
+
+    <section class="closing reveal">
+      <div class="closing__card">
+        <p>GET IN TOUCH</p>
+        <a href="mailto:mztian25@m.fudan.edu.cn">mztian25@m.fudan.edu.cn ↗</a>
+      </div>
+      <p class="closing__quote">Happy to chat about LLM agents, agentic training, and RL &mdash; reach out by email or WeChat.</p>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>&copy; <span id="year"></span> Muzhao Tian (田沐钊)</span><span>Last updated Dec 2026</span></footer>
+
+  <div class="wechat-pop" id="wechat" popover="auto" role="dialog" aria-label="WeChat">
+    <h3>WeChat</h3>
+    <p>Add me with this WeChat ID.</p>
+    <div class="wechat-pop__row"><code id="wechat-id">Moore_Tian</code><button id="wechat-copy" type="button">Copy</button></div>
+  </div>
+  <button class="to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="assets/main.js"></script>
+</body>
+</html>
