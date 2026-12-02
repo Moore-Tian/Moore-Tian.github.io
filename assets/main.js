@@ -53,3 +53,14 @@ $$(".reveal").forEach((el) => io.observe(el));
 
 /* footer year */
 $("#year").textContent = new Date().getFullYear();
+
+/* load the visitor map only when it is near the viewport */
+(() => {
+  const loader = document.querySelector('script[type="application/x-lazy-script"][data-src]');
+  if (!loader) return;
+  const load = () => { const s = document.createElement("script"); s.src = loader.dataset.src; s.async = true; loader.replaceWith(s); };
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: "240px" });
+    io.observe(loader.parentElement);
+  } else window.addEventListener("load", load, { once: true });
+})();

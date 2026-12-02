@@ -49,16 +49,31 @@ section = f'''
     </section>
 '''
 tail = '''
-    <section class="closing reveal">
-      <div class="closing__card">
-        <p>GET IN TOUCH</p>
-        <a href="mailto:mztian25@m.fudan.edu.cn">mztian25@m.fudan.edu.cn ↗</a>
+    <div class="closing reveal">
+      <div class="closing__text">
+        <p>Contact</p>
+        <a href="mailto:mztian25@m.fudan.edu.cn">mztian25@m.fudan.edu.cn <span aria-hidden="true">↗</span></a>
       </div>
-      <p class="closing__quote">Happy to chat about LLM agents, agentic training, and RL &mdash; reach out by email or WeChat.</p>
-    </section>
+      <section class="visitor-map" aria-label="Visitor map">
+        <div class="visitor-map__content">
+          <div class="visitor-map__widget">
+            <script id="_waumzt">
+              var _wau = window._wau || [];
+              _wau.push(["map", "54plrixwa7", "mzt", "280", "140", "dashmap", "default-red"]);
+            </script>
+            <script type="application/x-lazy-script" data-src="https://waust.at/m.js"></script>
+            <noscript>Enable JavaScript to view the visitor map.</noscript>
+          </div>
+          <a class="visitor-map__counter" href="https://hits.sh/moore-tian.github.io/home/" target="_blank" rel="noopener" aria-label="View pageview statistics">
+            <img src="https://hits.sh/moore-tian.github.io/home.svg?label=%20&amp;color=c4545e&amp;style=flat-square" alt="" loading="lazy" decoding="async" />
+            <span>views</span>
+          </a>
+        </div>
+      </section>
+    </div>
   </main>
 
-  <footer class="wrap"><span>&copy; <span id="year"></span> Muzhao Tian (田沐钊)</span><span>Last updated Dec 2026</span></footer>
+  <footer class="wrap"><span>&copy; <span id="year"></span> Muzhao Tian</span><a href="#top">Back to top ↑</a></footer>
 
   <div class="wechat-pop" id="wechat" popover="auto" role="dialog" aria-label="WeChat">
     <h3>WeChat</h3>
